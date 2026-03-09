@@ -1,0 +1,72 @@
+# Program that reads two numbers and outputs the larger value using conditional branching.
+
+
+Exercise 1
+
+
+NUM DAT 22				
+LDA NUM
+OUT
+HLT
+
+Maneira de usar dat alternativa →
+
+NUM DAT 22		
+LDA NUM
+OUT
+HLT
+
+//Jamais no meio
+
+Exercise 2
+inserindo 1 e add com endereco sem valor, 903 somando +1 com 902
+
+Exercise 3
+
+INP
+STA 10
+INP
+STA11
+INP
+ADD 10
+ADD 11
+OUT
+HTL
+
+
+Exercise 4
+
+INP
+STA X
+INP
+STA Y
+LDA X
+SUB Y
+OUT
+HLT
+X DAT 0
+Y DAT 0
+ 
+
+
+
+Exercise 5
+
+INP
+STA X
+INP
+STA Y
+LDA X
+SUB Y
+BRP EPOSITIVO
+LDA Y
+OUT
+HLT
+
+EPOSITIVO LDA X
+OUT
+HLT
+
+X DAT 0
+Y DAT 0
+

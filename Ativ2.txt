@@ -1,0 +1,22 @@
+Activity 1 — Instruction Encoding
+This exercise demonstrates the manual encoding of a RISC-V instruction in machine code.
+
+addi x6, x5, 0
+
+000000000000.0101.000.0110.0010011
+
+
+
+
+
+
+Activity 2 — Basic Arithmetic Operations
+This program performs a sequence of arithmetic operations using RISC-V assembly instructions.
+
+
+addi x1, x0, 1
+addi x2, x0, 2
+addi x3, x0, 3
+add x1, x1, x2
+add x1, x1, x3
+jal x0, 0
