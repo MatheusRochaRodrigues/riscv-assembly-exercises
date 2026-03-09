@@ -1,4 +1,4 @@
-# RISC-V program that converts integers to ASCII characters and prints them to standard output
+# RISC-V program that converts integers to ASCII characters and prints them to standard output 
 # demonstrating manual decimal digit extraction and basic syscall usage.  
 .global _start
 
